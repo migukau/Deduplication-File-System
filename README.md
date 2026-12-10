@@ -88,7 +88,7 @@ sudo fusermount3 -u /mnt/dedup
 <td align="center">
 <a href="https://github.com/migukau">
 <img src="https://github.com/migukau.png" width="100px;" alt="migukau"/><br />
-<sub><b>migukau</b></sub>
+<sub><b>Miguel Barbosa</b></sub>
 </a><br/>
 </td>
 </tr>
